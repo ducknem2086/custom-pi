@@ -1,0 +1,21 @@
+{
+  "name": "llm-local-pi",
+  "version": "0.1.0",
+  "description": "Pi provider and TUI telemetry for the local-llm service",
+  "keywords": ["pi-package"],
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ducknem2086/custom-pi.git"
+  },
+  "scripts": {
+    "test": "node --test tests/llm-local.test.ts"
+  },
+  "pi": {
+    "extensions": ["./extensions/llm-local.ts"]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
+  }
+}

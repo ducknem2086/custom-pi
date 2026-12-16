@@ -1,0 +1,4 @@
+{
+  "LLM_LOCAL_BASE_URL": "https://llm.example.com",
+  "LLM_API_KEY": "sk-local-replace-with-strong-secret-key"
+}
